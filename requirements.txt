@@ -1,0 +1,3 @@
+pytest>=7.0
+pytest-cov
+anyio>=4.16.0 # To remove a warning in pytest
